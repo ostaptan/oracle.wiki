@@ -1,4 +1,4 @@
-# Welcome to the oracle wiki!
+# Welcome pilgrim!
 
 ## [TODO list](https://github.com/ostaptan/oracle/wiki/TODO)
 
