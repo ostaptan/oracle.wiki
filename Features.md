@@ -1,7 +1,8 @@
 ## Features
 
 #### Radio
-
+- spen(), e.g.: *'SPeak ENglish Hello little brother'*
+- spua(), e.g.: *'SPeak UA Привіт маленький братику'*
 - joke(), e.g.: *'tell a joke'*
 - datetime_now(), e.g.: *'what|tell time'*
 - aphorism(), e.g.: *'tell aphorism|quote'*
@@ -11,13 +12,14 @@
 
 #### Searcher
 
-- topic_news('SCIENCE'), e.g.: *'tell news about science'* [WORLD NATION BUSINESS TECHNOLOGY ENTERTAINMENT SPORTS SCIENCE HEALTH]
-- local_news(), e.g.: *'tell news'*
+- topic_news('SCIENCE'), e.g.: *'news about science'* [WORLD NATION BUSINESS TECHNOLOGY ENTERTAINMENT SPORTS SCIENCE HEALTH]
+- local_news(), e.g.: *'local news'*
 - wiki('Ukraine'), e.g.: *'wiki|find about'*
 
 #### Writer
 
-- mustdo(), e.g.: *'fix time to build a shelter in the forest'*
+- mustdo(), e.g.: *'fix todo build a shelter in the forest'*
+- show_fixed(), e.g.: *'show todos'*
 
 #### Conductor
 
