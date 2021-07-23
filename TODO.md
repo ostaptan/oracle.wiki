@@ -4,6 +4,7 @@
 - Transformator from text 2 api by mainframe source dict. (Commander)
 - [Xaomi](https://github.com/rytilahti/python-miio) integration (Commander)
 - Screen recording and manipulation with [PyAutoGUI](https://pyautogui.readthedocs.io/en/latest/) (Screener)
+- comics showing https://xkcd.com/
 
 ##  to research
 
